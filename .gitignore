@@ -1,0 +1,9 @@
+controle_estoque
+*.exe
+*.out
+estoque.txt
+.DS_Store
+build_log.txt
+stdout.txt
+stderr.txt
+.vscode/
